@@ -12,6 +12,7 @@ export interface ButtonProps {
 
 export interface PropertyProps {
   name: string;
+  description: string;
   address: {
     state: string;
     city: string;

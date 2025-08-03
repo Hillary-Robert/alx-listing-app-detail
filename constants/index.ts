@@ -1,12 +1,12 @@
 
 export const DEFAULT_IMAGE = '/assets/apartment.jpg';
 
-
 import { PropertyProps } from "@/interfaces";
 
-export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
+export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
   {
     name: "Villa Ocean Breeze",
+    description: "A luxury villa in Bali offering a serene oceanfront escape with premium amenities and peaceful ambiance.",
     address: {
       state: "Seminyak",
       city: "Bali",
@@ -25,6 +25,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Mountain Escape Chalet",
+    description: "A cozy mountain getaway in Aspen with stunning views, a fireplace, and perfect for nature lovers.",
     address: {
       state: "Aspen",
       city: "Colorado",
@@ -43,6 +44,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Cozy Desert Retreat",
+    description: "A charming desert hideaway in Palm Springs, ideal for couples and small families seeking tranquility.",
     address: {
       state: "Palm Springs",
       city: "California",
@@ -61,6 +63,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "City Lights Penthouse",
+    description: "A luxurious penthouse in New York City featuring panoramic views and top-tier modern comforts.",
     address: {
       state: "New York",
       city: "New York",
@@ -79,6 +82,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Riverside Cabin",
+    description: "A quiet riverside escape in Queenstown with private dock and free kayaking for adventurous souls.",
     address: {
       state: "Queenstown",
       city: "Otago",
@@ -97,6 +101,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Modern Beachfront Villa",
+    description: "An elegant villa in Sidemen with direct beach access, private pool, and chef services for a lavish stay.",
     address: {
       state: "Sidemen",
       city: "Bali",
@@ -115,6 +120,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Lakeside Chalet",
+    description: "A scenic lakeside retreat in Banff perfect for relaxation, hiking, and breathtaking mountain views.",
     address: {
       state: "Banff",
       city: "Alberta",
@@ -133,6 +139,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Tropical Garden Villa",
+    description: "A peaceful villa surrounded by tropical gardens in Koh Samui, perfect for a nature-infused vacation.",
     address: {
       state: "Koh Samui",
       city: "Surat Thani",
@@ -151,6 +158,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Urban Loft",
+    description: "A stylish loft in the heart of Berlin offering modern design, connectivity, and urban convenience.",
     address: {
       state: "Berlin",
       city: "Berlin",
@@ -169,6 +177,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Secluded Forest Cabin",
+    description: "A rustic cabin in Whistler tucked within nature, complete with hot tub and forest seclusion.",
     address: {
       state: "Whistler",
       city: "British Columbia",
@@ -187,6 +196,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Cliffside Villa",
+    description: "An exclusive villa on the Amalfi coast with cliffside views, infinity pool, and pure elegance.",
     address: {
       state: "Amalfi",
       city: "Salerno",
@@ -205,6 +215,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Coastal Escape Villa",
+    description: "A beautiful beachfront retreat in Noosa, perfect for family getaways and seaside relaxation.",
     address: {
       state: "Noosa",
       city: "Queensland",
@@ -223,6 +234,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Historical Villa",
+    description: "A timeless villa in Florence blending classic charm and comfort in a historical setting.",
     address: {
       state: "Florence",
       city: "Tuscany",
@@ -241,6 +253,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Downtown Apartment",
+    description: "A smartly designed apartment in the heart of Tokyo, ideal for business and city explorers.",
     address: {
       state: "Tokyo",
       city: "Tokyo",
@@ -259,6 +272,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Luxury Safari Lodge",
+    description: "A high-end safari lodge in Serengeti offering guided tours and luxurious accommodations.",
     address: {
       state: "Serengeti",
       city: "Mara",
@@ -277,6 +291,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Countryside Cottage",
+    description: "A cozy cottage in the Cotswolds with fireplace and countryside charm, perfect for peaceful stays.",
     address: {
       state: "Cotswolds",
       city: "Gloucestershire",
@@ -295,6 +310,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Riverfront Mansion",
+    description: "A grand Parisian mansion by the river with private garden and exquisite views.",
     address: {
       state: "Paris",
       city: "Île-de-France",
@@ -313,6 +329,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Ski Chalet",
+    description: "A ski-in chalet in Zermatt with fireplace and mountain views, perfect for winter holidays.",
     address: {
       state: "Zermatt",
       city: "Valais",
@@ -331,6 +348,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Island Paradise Villa",
+    description: "A stunning villa in Seychelles offering beachfront luxury, private pool, and chef service.",
     address: {
       state: "Mahe",
       city: "Victoria",
@@ -349,6 +367,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   },
   {
     name: "Clifftop Retreat",
+    description: "An upscale retreat in Cape Town perched above the ocean with pool and self check-in convenience.",
     address: {
       state: "Cape Town",
       city: "Western Cape",
